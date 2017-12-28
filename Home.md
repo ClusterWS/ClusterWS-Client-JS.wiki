@@ -3,3 +3,4 @@ This is official ClusterWS Javascript Client you can find more information about
 The main purpose of this repository is to enable an easy way to connect front-end app with ClusterWS WebSocket server.
 
 1. [[Installation and Configuration]]
+2. [[Handle Socket]]
