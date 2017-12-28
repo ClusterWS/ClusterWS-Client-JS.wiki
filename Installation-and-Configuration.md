@@ -18,7 +18,7 @@ To connect to the server use `ClusterWS` instance:
 ```js
 let ClusterWS = require('clusterws-client-js').ClusterWS // only if you used npm
 
-let clusterws = new ClusterWS({
+let socket = new ClusterWS({
     url: 'ws://localhost:80'
 })
 ```
