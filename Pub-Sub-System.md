@@ -33,7 +33,7 @@ socket.on('connect', () => {
 ...
 ```
 
-in case if you want to get channel form the socket (must be subscribed before) you can use `getChannelByName` method
+in case if you want to get channel frlom the socket (must be subscribed before) you can use `getChannelByName` method
 
 ```js
 ...
@@ -42,4 +42,4 @@ channel.publish('message-to-that-channel')
 ...
 ```
 
-***Please note that you can subscribe to the channels only if socket is connected to the server (not before that). You can subscription on `connect` event or on any other events you emit from the server.***
+***Note: You can subscribe to the channels only if socket is connected to the server (not before that). You can subscribe on `connect` event or on any other events you emit from the server.***
