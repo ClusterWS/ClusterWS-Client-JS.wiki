@@ -3,7 +3,7 @@ ClusterWS JavaScript Client provide an easy interface to communicate with Cluste
 ***Please note that `send` and `on` events are used only to have `server` <-> `client` communication, you wont be able to communicate across different CPU and Machines (only if you use `publish` event from the server). To communicate across CPU and Machines use Pub/Sub system.***
 
 ### Listen on events from server
-To listen on events which are send from server you should use `on` method:
+To listen on events which are sent from server you should use `on` method:
 ```js
 ...
 socket.on('my-event-name', (data) => {
