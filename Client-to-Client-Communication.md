@@ -1,6 +1,6 @@
-Basically there are 2 ways to communicate between clients and both of them uses Pub/Sub System.
+Basically there are 2 ways to communicate between clients and both the ways uses Pub/Sub System.
 
-The first way does not include any server codding (all your logic is saved in front-end application). You `subscribe` , `watch` and `publish` from the front-end application.
+The first way does not include any server coding (all your logic is saved in front-end application). You `subscribe` , `watch` and `publish` from the front-end application.
 ```js
 socket.on('connect', () => {
     // Subscribe to the channel (can be any channels you want)
