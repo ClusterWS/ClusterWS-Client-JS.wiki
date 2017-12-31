@@ -1,12 +1,12 @@
-ClusterWS JavaScript Client provide an easy interface to communicate with ClusterWS server. 
+ClusterWS JavaScript Client provides an easy interface to communicate with ClusterWS server. 
 
-***Please note that `send` and `on` events are used only to have `server` <-> `client` communication, you wont be able to communicate across different CPU and Machines (only if you use `publish` event from the server). To communicate across CPU and Machines use Pub/Sub system.***
+***Please note that `send` and `on` events are used only to have `server` <-> `client` communication, you won't be able to communicate across different CPU and Machines. To communicate across CPU and Machines use Pub/Sub system. (check `client` <-> `client` communication guide for more information)***
 
 ### Listen on events from server
 To listen on events which are sent from server you should use `on` method:
 ```js
 ...
-socket.on('my-event-name', (data) => {
+socket.on('event-name', (data) => {
   // your code to execute on event
 })
 ...
@@ -17,17 +17,17 @@ ClusterWS JavaScript Client reserved events:
 ...
 // executed when client is connected to the server
 socket.on('connect', () => {
-  // your code to execute on event
+  // your code to execute on connect event
 })
 
 // executed when some error has happened
-socket.on('error', (error) => {
-  // your code to execute on event
+socket.on('error', (err) => {
+  // your code to execute on error event
 })
 
 // executed when client is disconnected from the server
 socket.on('disconnect', (code, reason) => {
-  // your code to execute on event
+  // your code to execute on disconnect event
 })
 ...
 ```
@@ -36,11 +36,10 @@ socket.on('disconnect', (code, reason) => {
 To send message to the server you should use `send` method:
 ```js
 ...
-// data can be anything you want
-socket.send('my-event-name', data)
+socket.send('event-name', 'any-data-you-want')
 ...
 ```
 
-*Try to do not send events which starts with `#` or reserved `disconnect`, `connection`, `error` events.*
+*Try to do not use events which starts with `#` or reserved `disconnect`, `connection`, `error` events.*
 
 
