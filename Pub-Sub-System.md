@@ -14,7 +14,7 @@ socket.on('connect', () => {
     })
 
     // Publish any message you want
-    channel.publish('any-message-you-want')
+    channel.publish('any-data-you-want')
 
     // Unsubscribe from the channel
     channel.unsubscribe()
@@ -28,17 +28,17 @@ also you can chain everything if you want
 socket.on('connect', () => {
     socket.subscribe('any-channel-name').watch((message) => {
         // Execute code when receive any messages on the channel 
-    }).publish('any-message-you-want')
+    }).publish('any-data-you-want')
 })
 ...
 ```
 
-in case if you want to get channel frlom the socket (must be subscribed before) you can use `getChannelByName` method
+in case if you want to get channel from the socket (must be subscribed before) you can use `getChannelByName` method
 
 ```js
 ...
 const channel = socket.getChannelByName('channel-name')
-channel.publish('message-to-that-channel')
+channel.publish('data-to-that-channel')
 ...
 ```
 
