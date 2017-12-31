@@ -16,7 +16,7 @@ npm install --save clusterws-client-js
 ### Configurations
 To connect to the server use `ClusterWS` instance: 
 ```js
-let ClusterWS = require('clusterws-client-js').ClusterWS // only if you used npm
+let ClusterWS = require('clusterws-client-js') // only if you used npm 
 
 let socket = new ClusterWS({
     url: 'ws://localhost:80'
