@@ -20,7 +20,7 @@ socket.on('connect', () => {
   // your code to execute on connect event
 })
 
-// executed when some error has happened
+// executed when error has happened
 socket.on('error', (err) => {
   // your code to execute on error event
 })
