@@ -62,7 +62,7 @@ socketServer.on('connection', (socket) => {
 ```
 
 How you get `receiverId` on front-end you have to figure that out by your self as there many different ways of doing it.
-There are also ways to implement this logic differently by making sure that you publish message trough Pub/Sub System another vise user may not receive the messages.
+There are also ways to implement this logic differently but make sure that you sue Pub/Sub system to implement `client` => `client` communication.
 
 Note that above code is just an example which shows you how everything works.
 
