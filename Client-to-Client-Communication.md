@@ -24,9 +24,9 @@ socket.on('connect', () => {
 })
 
 // Server
-socketServer.on('connection', (socket) => {
+wss.on('connection', (socket) => {
    socket.on('event-name', (message) => {
-       socketServer.publish('any channel you want to publish', message)
+       wss.publish('any channel you want to publish', message)
    })
 })
 ```
@@ -54,9 +54,9 @@ socket.on('connect', () => {
 
 // Server
 // onsubscribe middleware implementation (find in server documnetation)
-socketServer.on('connection', (socket) => {
+wss.on('connection', (socket) => {
    socket.on('send-to-friend', (message) => {
-       socketServer.publish(message.receiverId, message.message)
+       wss.publish(message.receiverId, message.message)
    })
 })
 ```
