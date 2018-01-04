@@ -5,10 +5,10 @@ In this documentation we will show the only functionality of Pub/Sub system for 
 const channel
 
 socket.on('connect', () => {
-    // Subscribe to the channel (can be any channels you want)
+    // Subscribe to the channel (can be any channel you want)
     channel = socket.subscribe('channel-name')
     
-    // Listen on messages in that channel
+    // Listen on messages to that channel
     channel.watch((message) => {
         // Execute code when receiving messages on the channel 
     })
