@@ -7,9 +7,9 @@ npm install --save clusterws-client-js
 ```
 
 * Import globally in the html script:
-1. Navigate to `dist/browser`
-2. Copy `clusterws.[min].js` to your project
-3. Import it in html with `<script src="path/to/clusterws.[min].js"></script>`
+1. Navigate to `dist/browser`.
+2. Copy `clusterws.[min].js` to your project.
+3. Import it in html with `<script src="path/to/clusterws.[min].js"></script>`.
 4. Don't forget to take `LICENSE` file :)
 
 
