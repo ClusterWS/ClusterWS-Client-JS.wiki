@@ -6,7 +6,7 @@
 
 The main purpose of this repository is to enable an easy way to connect front-end app with ClusterWS WebSocket server.
 
-Please follow all changes in [Releases](https://github.com/ClusterWS/ClusterWS/releases).
+Please follow all changes in [Releases](https://github.com/ClusterWS/ClusterWS-Client-JS/releases).
 
 ### Guides
 
