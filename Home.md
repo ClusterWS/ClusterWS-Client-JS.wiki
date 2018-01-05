@@ -1,4 +1,8 @@
-This is official ClusterWS Javascript Client you can find more information about CLusterWS [here](https://github.com/ClusterWS/ClusterWS).
+<h3 align="center">ClusterWS Javascript Client</h3> 
+
+<p align="center">
+ <img src="https://cdn.rawgit.com/goriunov/159120ca6a883d8d4e75543ec395d361/raw/f4c3c36ac1ab75beedcf73312272b60dac33ecfa/clusterws.svg" width="300">
+</p>
 
 The main purpose of this repository is to enable an easy way to connect front-end app with ClusterWS WebSocket server.
 
