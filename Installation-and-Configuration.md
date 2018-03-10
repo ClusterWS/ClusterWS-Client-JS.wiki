@@ -28,9 +28,11 @@ let socket = new ClusterWS({
 {
     url: '{string} url to the server with ws/wss and port at the end. (must be provided)',
     autoReconnect: '{boolean} allow to auto-reconnect to the server on lost connection. (default false)',
-    reconnectionAttempts: '{number} how many times to try, 0 means unlimit amount. (default 0)',
-    reconnectionIntervalMin: '{number} how long min time wait in ms. (default 1000)', 
-    reconnectionIntervalMax: '{number} how long max time wait in ms. (default 5000)'
+    autoReconnectOptions: {
+        attempts: '{number} how many times to try, 0 means unlimit amount. (default 0)',
+        minInterval: '{number} how long min time wait in ms. (default 1000)',
+        maxInterval: '{number} how long max time wait in ms. (default 5000)'
+    }
 }
 ```
 
