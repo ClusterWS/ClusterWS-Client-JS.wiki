@@ -6,7 +6,7 @@
 
 *Official JavaScript Client library for **[ClusterWS](https://github.com/ClusterWS/ClusterWS) - lightweight, fast and powerful** framework for building **horizontally & vertically scalable** WebSocket applications in Node.js*
 
-Please follow all changes in [Releases](https://github.com/ClusterWS/ClusterWS-Client-JS/releases).
+You can find CHANGELOG in [Releases](https://github.com/ClusterWS/ClusterWS-Client-JS/releases).
 
 ### Guides
 
