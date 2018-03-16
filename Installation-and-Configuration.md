@@ -33,7 +33,7 @@ let socket = new ClusterWS({
 ### Available Configurations
 * **url:** `{string}` url to the server with `ws/wss` and `port` like `ws://localhost:80`. (must be provided).
 * **autoReconnect:** `{boolean}` allow to auto-reconnect to the server on lost connection with code which is not equal `1000`. (default `false`).
-* **autoReconnectOptions:** `{object}` additional configurations (optional).
+* **autoReconnectOptions:** `{object}` additional auto reconnect configurations (optional).
    * **attempts:** `{number}` how many times try to reconnect, `0` means unlimited amount. (default `0`)
    * **minInterval:** `{number}` min amount to wait before next attempt to connect. (default `1000`)
    * **maxInterval:** `{number}` max amount to wait before next attempt to connect. (default `5000`)
