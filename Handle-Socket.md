@@ -1,20 +1,31 @@
-ClusterWS JavaScript Client provides an easy interface to communicate with ClusterWS server. 
+#### JavaScript | [TypeScript]()
 
-***Please note that `send` and `on` events are used only for `server` <-> `client` communication, you won't be able to communicate with another user across different CPU and Machines. To communicate with another user across CPU and Machines use Pub/Sub system. (check `client` <-> `client` communication guide for more information)***
+**Page Content:** 
+- [Listen on events from the client ](#listen-on-events-from-the-server)
+- [Send events to the client](#send-events-to-the-server)
+- [ClusterWS JavaScript Client reserved events](#clusterws-javascript-client-reserved-events)
 
-### Listen on events from server
-To listen on events which are sent from server you should use `on` method:
+***Note:** that `send` method allows only direct  `server <-> client` communication, don't use `send` method to communicate between different clients as it will not scale, for communication between different clients use `Pub/Sub` system.*
+
+### Listen on events from the server
+To listen on events which are send from the server use `on` method provided by `socket`:
 ```js
-...
-socket.on('event-name', (data) => {
+// Listen on method from client
+socket.on('myeventname', (data) => {
   // your code to execute on event
 })
-...
 ```
 
-ClusterWS JavaScript Client reserved events:
+### Send events to the server
+To send message to the server use `send` method provided by `socket`:
 ```js
-...
+// you can send any 'data'
+socket.send('nameoftheevent', data)
+```
+***Note:** do not to send events which starts with `#` or reserved events such as `disconnect`, `connection`, `error`.*
+
+### ClusterWS JavaScript Client reserved events:
+```js
 // executed when client is connected to the server
 socket.on('connect', () => {
   // your code to execute on connect event
@@ -29,17 +40,4 @@ socket.on('error', (err) => {
 socket.on('disconnect', (code, reason) => {
   // your code to execute on disconnect event
 })
-...
 ```
-
-### Send events to the server
-To send message to the server you should use `send` method:
-```js
-...
-socket.send('event-name', 'any-data-you-want')
-...
-```
-
-*Try to do not use events which starts with `#` or reserved `disconnect`, `connection`, `error` events.*
-
-
