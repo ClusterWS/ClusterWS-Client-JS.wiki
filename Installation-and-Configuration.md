@@ -17,7 +17,7 @@ npm i--save clusterws-client-js
 1. Navigate to `dist/browser` in repo.
 2. Copy `clusterws.[min].js` to your project.
 3. Import it in html with `<script src="path/to/clusterws.[min].js"></script>`.
-4. Don't forget to take `LICENSE` file (of cause not many people will do that so just give as a star :star:)
+4. Don't forget to take `LICENSE` file (of cause not many people will do that so just give as stars :star:)
 
 ### Simple Configuration:
 To connect to the server use `ClusterWS` instance: 
