@@ -37,6 +37,9 @@ let socket = new ClusterWS({
    * **attempts:** `{number}` how many times try to reconnect, `0` means unlimited amount. (default `0`)
    * **minInterval:** `{number}` min amount to wait before next attempt to connect. (default `1000`)
    * **maxInterval:** `{number}` max amount to wait before next attempt to connect. (default `5000`)
+* **encodeDecodeEngine:** `{object}` allow to implement custom encode decode system for your messages (optional).
+   * **encode:** `{function}` function which gets `message` as param and must return message back (after encoding).
+   * **decode:** `{function}` function which gets `message` as param and must return message back (after decoding).
 
 
 
