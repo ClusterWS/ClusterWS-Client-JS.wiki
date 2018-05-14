@@ -2,7 +2,7 @@ ClusterWS Pub/Sub system is the only way to communicate between different client
 In this documentation we will show the only functionality of Pub/Sub system for more examples of `client` <-> `client` communication check ***Client to Client Communication*** guide.
 ```js
 ...
-const channel
+let channel
 
 socket.on('connect', () => {
     // Subscribe to the channel (can be any channel you want)
