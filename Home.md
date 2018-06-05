@@ -15,4 +15,4 @@ You can find CHANGELOG in [Releases](https://github.com/ClusterWS/ClusterWS-Clie
 3. [[Pub/Sub System]]
 4. [[Client to Client Communication]]
 
-### You can find some example how to use ClusterWS in [ClusterWS-Example repository](https://github.com/ClusterWS/ClusterWS-Examples).
+### You can find some example how to use ClusterWS in [ClusterWS-Examples repository](https://github.com/ClusterWS/ClusterWS-Examples).
