@@ -1,4 +1,4 @@
-#### JavaScript | [TypeScript]()
+#### JavaScript
 
 **Page Content:** 
 - [Listen on events from the client ](#listen-on-events-from-the-server)
