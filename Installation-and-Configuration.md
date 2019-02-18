@@ -1,4 +1,4 @@
-#### JavaScript | [TypeScript]()
+#### JavaScript
 
 **Page Content:** 
 - [Installation](#installation)
